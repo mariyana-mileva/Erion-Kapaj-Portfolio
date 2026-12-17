@@ -2,180 +2,74 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Erion Kapaj — Bio</title>
-    <link rel="stylesheet" href="css/bio.css">
-    <link rel="stylesheet" href="css/shared.css">
-    <link rel="stylesheet" href="css/layout-fix.css">
-    <link rel="stylesheet" href="css/enhance.css">
+    <link rel="stylesheet" href="css/site.css">
     <script defer src="script.js"></script>
-
 </head>
-<body class="page-bio">
-
-    <div class="mobile-nav">
-        <ul>
-            <li>
-                <a href="#" class="toggle-button">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </a>
-            </li>
-
-            <li>
-                <img src="images/inlinelogo.png" alt="Erion Kapaj">
-            </li>
-        </ul>
+<body>
+  <header class="mobile-bar">
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html"><img src="images/inlinelogo.png" alt="Erion Kapaj"></a>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="paintings-home.html">Works</a>
+    <a href="bio.html">Bio</a>
+    <a href="contact.html">Contact Me</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+<div class="site-shell">
+  <aside class="sidebar">
+    <div>
+      <a class="brand" href="index.html"><img src="images/stackedlogo.png" alt="Erion Kapaj"></a>
+      <nav class="side-nav">
+          <a href="paintings-home.html">Works <img class="arrow" src="images/rightarrow.png" alt=""></a>
+          <a class="is-active" href="bio.html">Bio</a>
+          <a href="contact.html">Contact Me</a>
+          <a href="shop.html">Shop</a>
+      </nav>
     </div>
-
-    <div class="navbar-links" id="mobile-links">
-
-                <ul>
-            <li>
-            <a href="paintings-home.html">
-                <div class="portfolio">
-                    <span class="hover-underline-animation">Works</span>
-                    <img src="images/rightarrow.png" alt="">
-                </div>
-            </a>
-            </li>
-            <li>
-            <a href="bio.html">
-                <span class="hover-underline-animation">Bio</span>
-            </a>
-            </li>
-            <li>
-            <a href="contact.html">
-                <span class="hover-underline-animation">Contact Me</span>
-            </a>
-            </li>
-            <li>
-                <a href="shop.html">
-                    <span class="hover-underline-animation">Shop</span>
-                </a>
-            </li>
-        </ul>
-
+    <div class="side-foot">
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn"><img src="images/in.png" alt=""></a>
+        <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></a>
+        <a href="#" aria-label="Twitter"><img src="images/tw.png" alt=""></a>
+      </div>
+      <small>&copy; 2023 Erion Kapaj<br>All rights reserved</small>
     </div>
-
-    <div class="sidebar">
-
-        <div class="hamburger">
-
-            <div> 
-                <a href="index.html">
-                    <img src="images/stackedlogo.png" alt="Erion Kapaj">
-                </a>
-            </div>
-            
+  </aside>
+  <main class="page">
+    <section class="bio-hero">
+      <img src="images/1elliot.jpg" alt="Portrait of Erion Kapaj">
+      <div class="caption">
+        <p class="eyebrow">Artist</p>
+        <p>Athens-based painter &amp; sculptor</p>
+      </div>
+    </section>
+    <section class="bio-body">
+      <p class="eyebrow">About</p>
+      <h1>Erion Kapaj</h1>
+      <p class="prose">I am a Greek artist living and working in Athens. I finished my study at the Athens School of Fine Arts, under the famous sculptor George Lappas. I am a professional artist. I work as an art teacher preparing students for entering Art Schools. Art is my life and I paint every single day. I paint abstract and figurative acrylic and oil paintings. I love also mathematics and building sailboats.</p>
+      <img class="scape" src="images/santorini.jpg" alt="Santorini city view">
+      <div class="bio-meta">
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:erionkapaj@gmail.com">erionkapaj@gmail.com</a>
         </div>
-
-        <div class="navbar-links">
-
-            <ul>
-                <li>
-                <a href="paintings-home.html">
-                    <div class="portfolio">
-                        <span class="hover-underline-animation">Works</span>
-                        <img src="images/rightarrow.png" alt="">
-                    </div>
-                </a>
-                </li>
-                <li>
-                <a href="bio.html">
-                    <span class="hover-underline-animation">Bio</span>
-                </a>
-                </li>
-                <li>
-                <a href="contact.html">
-                    <span class="hover-underline-animation">Contact Me</span>
-                </a>
-                </li>
-                <li>
-                <a href="shop.html">
-                    <span class="hover-underline-animation">Shop</span>
-                </a>
-                </li>
-            </ul>
-
+        <div>
+          <h2>Follow</h2>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><img src="images/in.png" alt=""></a>
+            <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></a>
+            <a href="#" aria-label="Twitter"><img src="images/tw.png" alt=""></a>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <ul class="icons">
-            
-            <div class="socials">
-                <li><img src="images/in.png" alt="LinkedIn"></li>
-                <li><img src="images/fb.png" alt="Facebook"></li>
-                <li><img src="images/tw.png" alt="Twitter"></li>
-            </div>
-
-            <div class="bottom-text">
-                <li><p>&copy Copyright 2023 Erion Kapaj</p></li>
-                <li><p>All rights reserved</p></li>
-            </div>
-        </ul>
-
-    </div>
-
-
-    <main>
-        <div class="details">
-            <img src="images/1elliot.jpg" alt="Portrait of Erion Kapaj">
-            <div class="bio-caption">
-                <p class="eyebrow">Artist</p>
-                <p>Athens-based painter &amp; sculptor</p>
-            </div>
-        </div>
-
-        <section class="info">
-            <p class="eyebrow">About</p>
-            <h1>ERION KAPAJ</h1>
-            <p>I am a Greek artist living and working in Athens. I finished my study at the Athens
-               School of Fine Arts, under the famous sculptor George Lappas. I am a professional artist.
-               I work as an art teacher preparing students for entering Art Schools. Art is my life and
-               I paint every single day. I paint abstract and figurative acrylic and oil paintings. I love
-               also mathematics and building sailboats.
-            </p>
-            <img src="images/santorini.jpg" alt="Santorini city view">
-
-            <div class="contacts">
-                <div class="email">
-                    <h3>CONTACT</h3>
-                    <img src="images/mail.png" alt=""><a href="mailto:erionkapaj@gmail.com">erionkapaj@gmail.com</a>
-                </div>
-
-                <div class="follow">
-                    <h3>FOLLOW</h3>
-                    <li><a href="#" aria-label="LinkedIn"><img src="images/in.png" alt="LinkedIn"></a></li>
-                    <li><a href="#" aria-label="Facebook"><img src="images/fb.png" alt="Facebook"></a></li>
-                    <li><a href="#" aria-label="Twitter"><img src="images/tw.png" alt="Twitter"></a></li>
-                </div>
-
-                <div class="last">
-                    <h2>See you again soon</h2>
-                    <p>&copy; Copyright 2023 Erion Kapaj. All rights reserved</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        
-        <ul class="mobile-footer">
-            
-            <div class="mobile-socials">
-                <li><img src="images/in.png" alt="LinkedIn"></li>
-                <li><img src="images/fb.png" alt="Facebook"></li>
-                <li><img src="images/tw.png" alt="Twitter"></li>
-            </div>
-
-            <div class="mobile-bottom-text">
-                <li><p>&copy Copyright 2023 Erion Kapaj. All rights reserved</p></li>
-            </div>
-        </ul>
-    </footer>
-
-
+  </main>
+</div>
 </body>
 </html>

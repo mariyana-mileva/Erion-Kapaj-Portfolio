@@ -1,103 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Erion Kapaj — Works · Sculptures</title>
-    <script src="https://kit.fontawesome.com/42c8ede403.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/shared.css">
-    <link rel="stylesheet" href="css/layout-fix.css">
-    <link rel="stylesheet" href="css/enhance.css">
-    <script defer src="sculptures-home.js"></script>
+    <link rel="stylesheet" href="css/site.css">
+    <script defer src="script.js"></script>
+    <script>window.GALLERY = { json: 'sculptures.json', rootId: 'gallery', mode: 'works' };</script>
+    <script defer src="gallery.js"></script>
 </head>
-
 <body>
-    <header>
-        <div class="topbar">
-
-            <div class="hamburger">
-
-                <div>
-                    <!--<h2>Erion</h2>
-                        <h2 id="red">Kapaj</h2>-->
-
-                    <a href="index.html">
-                        <img src="images/stackedlogo.png" alt="Erion Kapaj">
-                    </a>
-                </div>
-
-                <a href="#" class="toggle-button">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </a>
-
-            </div>
-
-            <div class="navbar-links">
-                <div class="logoAndBack">
-                    <div class="logoto">
-                        <p class="writtenLogo"> <a href="index.html">E r i o n &nbsp <span class="surname">K a p a
-                            j</span></a></p>
-
-
-                    </div>
-                    <div class="backButtons-shop">
-                        <!-- <a href="index.html" class="backButton">Back</a> -->
-                        <div id="backButtonContainer"></div>
-                        <a href="shop.html" class="toPortfolio">TO SHOP</a>
-                    </div>
-                    <ul>
-                        <li>
-                            <a href="paintings-home.html">
-                                <span class="hover-underline-animation">Paintings</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="sculptures-home.html">
-                                <span class="hover-underline-animation">Sculptures</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="drawings-home.html">
-                                <span class="hover-underline-animation">Drawings</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="photography-home.html">
-                                <span class="hover-underline-animation">Photography</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="toys-home.html">
-                                <span class="hover-underline-animation">Toys</span>
-                            </a>
-                        </li>
-                    </ul>
-                    <nav class="site-nav" aria-label="Site">
-                        <a href="index.html">Home</a>
-                        <a href="bio.html">Bio</a>
-                        <a href="contact.html">Contact</a>
-                        <a href="shop.html">Shop</a>
-                    </nav>
-
-                </div>
-
-            </div>
-
-        </div>
-    </header>
-
-
-    <div id="sculptures" class="gallery-grid">
-
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="index.html">Erion <span class="surname">Kapaj</span></a>
+      <div class="top-actions">
+        <div id="backSlot" hidden></div>
+        <a class="btn btn-ghost" href="shop.html">To shop</a>
+      </div>
+      <nav class="cat-nav" aria-label="Categories">
+        <a href="paintings-home.html">Paintings</a>
+        <a href="sculptures-home.html" class="is-active">Sculptures</a>
+        <a href="drawings-home.html">Drawings</a>
+        <a href="photography-home.html">Photography</a>
+        <a href="toys-home.html">Toys</a>
+      </nav>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="bio.html">Bio</a>
+        <a href="contact.html">Contact</a>
+        <a href="shop.html">Shop</a>
+      </nav>
     </div>
-
+  </header>
+  <main class="top-page">
+    <div class="section-head">
+      <p class="eyebrow">Works</p>
+      <h1>Sculptures</h1>
+    </div>
+    <div id="gallery" class="gallery-grid"></div>
     
 
+  </main>
 </body>
-
 </html>

@@ -2,105 +2,48 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Erion Kapaj — Shop</title>
-    <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/shared.css">
-    <link rel="stylesheet" href="css/layout-fix.css">
-    <link rel="stylesheet" href="css/enhance.css">
+    <link rel="stylesheet" href="css/site.css">
     <script defer src="script.js"></script>
 </head>
 <body>
-    <header>
-        <div class="topbar">
-            <div class="hamburger">
-                <div>
-                    <a href="index.html">
-                        <img src="images/stackedlogo.png" alt="Erion Kapaj">
-                    </a>
-                </div>
-                <a href="#" class="toggle-button" aria-label="Menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </a>
-            </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="index.html">Erion <span class="surname">Kapaj</span><span class="sub">Shop</span></a>
+      <div class="top-actions">
+        <div id="backSlot" hidden></div>
+        <a class="btn btn-ghost" href="paintings-home.html">To work</a>
+      </div>
+      <nav class="cat-nav" aria-label="Categories">
+        <a href="paintings.html">Paintings</a>
+        <a href="sculptures.html">Sculptures</a>
+        <a href="drawings.html">Drawings</a>
+        <a href="photography.html">Photography</a>
+        <a href="toys.html">Toys</a>
+      </nav>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="bio.html">Bio</a>
+        <a href="contact.html">Contact</a>
+        <a href="shop.html">Shop</a>
+      </nav>
+    </div>
+  </header>
+  <main class="top-page">
+    <div class="section-head">
+      <p class="eyebrow">Available works</p>
+      <h1>Shop</h1>
+      <p class="lead">Browse by category.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="paintings.html"><img src="images/paintings/2.jpg" alt=""><span>Paintings</span></a>
+      <a class="hub-card" href="sculptures.html"><img src="images/sculptures/3.jpg" alt=""><span>Sculptures</span></a>
+      <a class="hub-card" href="drawings.html"><img src="images/drawings/1.JPG" alt=""><span>Drawings</span></a>
+      <a class="hub-card" href="photography.html"><img src="images/finland4.jpg" alt=""><span>Photography</span></a>
+      <a class="hub-card" href="toys.html"><img src="images/toys/27.jpg" alt=""><span>Toys</span></a>
+    </div>
 
-            <div class="navbar-links">
-                <div class="logoAndBack">
-                    <div class="logoto">
-                        <p class="writtenLogo">
-                            <a href="index.html">E r i o n &nbsp <span class="surname">K a p a j</span><br><span class="shop-logo">S H O P</span></a>
-                        </p>
-                    </div>
-                    <div class="backButtons-shop">
-                        <div id="backButtonContainer"></div>
-                        <a href="paintings-home.html" class="toPortfolio">TO WORK</a>
-                    </div>
-                    <ul>
-                        <li>
-                            <a href="paintings.html">
-                                <span class="hover-underline-animation">Paintings</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="sculptures.html">
-                                <span class="hover-underline-animation">Sculptures</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="drawings.html">
-                                <span class="hover-underline-animation">Drawings</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="photography.html">
-                                <span class="hover-underline-animation">Photography</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="toys.html">
-                                <span class="hover-underline-animation">Toys</span>
-                            </a>
-                        </li>
-                    </ul>
-                    <nav class="site-nav" aria-label="Site">
-                        <a href="index.html">Home</a>
-                        <a href="bio.html">Bio</a>
-                        <a href="contact.html">Contact</a>
-                        <a href="shop.html">Shop</a>
-                    </nav>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main class="shop-hub">
-        <h1>Shop</h1>
-        <p class="shop-hub-lead">Browse available works by category.</p>
-        <div class="shop-hub-grid">
-            <a class="shop-hub-card" href="paintings.html">
-                <img src="images/paintings/2.jpg" alt="Paintings">
-                <span>Paintings</span>
-            </a>
-            <a class="shop-hub-card" href="sculptures.html">
-                <img src="images/sculptures/3.jpg" alt="Sculptures">
-                <span>Sculptures</span>
-            </a>
-            <a class="shop-hub-card" href="drawings.html">
-                <img src="images/drawings/1.JPG" alt="Drawings">
-                <span>Drawings</span>
-            </a>
-            <a class="shop-hub-card" href="photography.html">
-                <img src="images/finland4.jpg" alt="Photography">
-                <span>Photography</span>
-            </a>
-            <a class="shop-hub-card" href="toys.html">
-                <img src="images/toys/27.jpg" alt="Toys">
-                <span>Toys</span>
-            </a>
-        </div>
-    </main>
+  </main>
 </body>
 </html>

@@ -1,19 +1,24 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const selectedItem = JSON.parse(localStorage.getItem('selectedItem'));
-    if (!selectedItem) {
-        window.location.href = 'index.html';
-        return;
-    }
+  const selectedItem = JSON.parse(localStorage.getItem('selectedItem') || 'null');
+  if (!selectedItem) {
+    window.location.href = 'index.html';
+    return;
+  }
 
-    const imageElement = document.getElementById('single-img');
-    imageElement.src = selectedItem.path;
-    imageElement.alt = selectedItem.title || 'Artwork';
+  const img = document.getElementById('detail-img');
+  const title = document.getElementById('detail-title');
+  const date = document.getElementById('detail-date');
+  const summary = document.getElementById('detail-summary');
 
-    document.getElementById('title').textContent = selectedItem.title || '';
-    document.getElementById('date').textContent = selectedItem.date || '';
-    document.getElementById('description').textContent = selectedItem.summary || '';
+  if (img) {
+    img.src = selectedItem.path;
+    img.alt = selectedItem.title || 'Artwork';
+  }
+  if (title) title.textContent = selectedItem.title || '';
+  if (date) date.textContent = selectedItem.date ? String(selectedItem.date).slice(0, 4) : '';
+  if (summary) summary.textContent = selectedItem.summary || '';
 
-    document.title = selectedItem.title
-        ? `Erion Kapaj — ${selectedItem.title}`
-        : 'Erion Kapaj — Artwork';
+  if (selectedItem.title) {
+    document.title = `Erion Kapaj — ${selectedItem.title}`;
+  }
 });

@@ -1,38 +1,25 @@
-const toggleButton = document.getElementsByClassName('toggle-button')[0];
-const mobileLinks = document.getElementById('mobile-links');
-const mobileNav = document.getElementsByClassName('mobile-nav')[0];
+document.addEventListener('DOMContentLoaded', () => {
+  const toggle = document.querySelector('.menu-toggle');
+  const mobileNav = document.querySelector('.mobile-nav');
 
-if (toggleButton) {
-    toggleButton.addEventListener('click', (event) => {
-        event.preventDefault();
-        if (mobileLinks) {
-            mobileLinks.classList.toggle('active');
-        } else {
-            // Fallback for pages that only use the first navbar-links panel
-            const navbarLinks = document.getElementsByClassName('navbar-links')[0];
-            if (navbarLinks) {
-                navbarLinks.classList.toggle('active');
-            }
-        }
-        if (mobileNav) {
-            mobileNav.classList.toggle('active');
-        }
-        toggleButton.classList.toggle('open');
-        document.body.classList.toggle('nav-open');
+  if (toggle && mobileNav) {
+    toggle.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('is-open');
+      toggle.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.classList.toggle('nav-open', open);
     });
-}
+  }
+});
 
 function openItem(itemId) {
-    fetch('homepage.json')
-        .then((response) => response.json())
-        .then((data) => {
-            const item = data.find((entry) => entry.id === itemId);
-            if (item) {
-                localStorage.setItem('selectedItem', JSON.stringify(item));
-                window.location.href = 'item.html';
-            } else {
-                console.log('Item not found');
-            }
-        })
-        .catch((error) => console.log(error));
+  fetch('homepage.json')
+    .then((response) => response.json())
+    .then((data) => {
+      const item = data.find((entry) => entry.id === itemId);
+      if (!item) return;
+      localStorage.setItem('selectedItem', JSON.stringify(item));
+      window.location.href = 'item.html';
+    })
+    .catch((error) => console.error(error));
 }

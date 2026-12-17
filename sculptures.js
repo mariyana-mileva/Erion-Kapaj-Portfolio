@@ -36,13 +36,16 @@ function jsononscreen(data) {
 
 
 function showDetail(event) {
-    console.log(event.srcElement.dataset.index);
+    const card = event.target.closest('.artcards');
+    const img = card ? card.querySelector('img[data-index]') : event.target;
+    const index = img && img.dataset ? img.dataset.index : event.srcElement.dataset.index;
+    if (index === undefined || index === null) return;
     test.innerHTML = "";
     fetch('sculptures.json')
         .then(response => response.json())
         .then(data => {
-            console.log(data[event.srcElement.dataset.index].path);
-            const currentItem = data[event.srcElement.dataset.index];
+            console.log(data[index].path);
+            const currentItem = data[index];
 
             const singleItemDiv = document.createElement('div');
             singleItemDiv.classList.add('singleitem');

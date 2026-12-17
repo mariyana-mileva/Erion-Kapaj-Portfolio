@@ -1,10 +1,15 @@
 /* GENERAL STYLING */
 
+:root{
+    --titles: 'Roboto Condensed';
+}
+
 *{
     margin: 0;
     padding: 0;
     text-decoration: none;
     list-style: none;
+    font-family: var(--titles), sans-serif;
 }
 
 body{

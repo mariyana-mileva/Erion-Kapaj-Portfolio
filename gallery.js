@@ -38,10 +38,13 @@ document.addEventListener('DOMContentLoaded', () => {
       card.className = 'art-card';
       card.tabIndex = 0;
       card.innerHTML = `
-        <img src="${item.path}" alt="${escapeHtml(item.title || 'Artwork')}" loading="lazy">
+        <div class="card-media">
+          <img src="${item.path}" alt="${escapeHtml(item.title || 'Artwork')}" loading="lazy">
+          <div class="tile-overlay">View</div>
+        </div>
         <div class="meta">
-          <div><b>Title</b>${escapeHtml(item.title || '')}</div>
-          <div><b>Year</b>${escapeHtml(year)}</div>
+          <strong>${escapeHtml(item.title || 'Artwork')}</strong>
+          <span>${escapeHtml(year)}</span>
         </div>
       `;
       const open = () => showDetail(index);

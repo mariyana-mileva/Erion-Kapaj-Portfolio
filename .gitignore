@@ -1,0 +1,10 @@
+# Course documents — not part of the public portfolio site
+Documents/
+
+# Unused font families (site uses Roboto Condensed + Anton only)
+fonts/Roboto-*
+fonts/RobotoSlab*
+fonts/OpenSans*
+
+# Prefer woff2 only
+fonts/*.woff

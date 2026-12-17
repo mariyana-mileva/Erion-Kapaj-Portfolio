@@ -537,32 +537,44 @@ main h2{
     }
 
     .toggle-button {
-        display: flex;
+        display: none;
     }
 
-    .navbar-links {
+    /* Keep works/shop topbar navigation visible on small screens */
+    .topbar .navbar-links {
+        display: block;
+        width: 100%;
+        position: sticky;
+        top: 0;
+        margin-top: 0;
+    }
+
+    .topbar .navbar-links ul {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+        left: 0;
+        padding: 0.75rem 1rem 1rem;
+        justify-content: flex-start;
+    }
+
+    .topbar .navbar-links li a {
+        font-size: 0.95rem;
+        color: #111;
+    }
+
+    .topbar .hamburger {
+        display: none;
+    }
+
+    .sidebar .navbar-links {
         display: none;
         width: 100%;
     }
 
-    .navbar-links ul {
-        width: 100%;
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .navbar-links.active {
+    .sidebar .navbar-links.active {
         display: flex;
-    }
-
-    .hamburger{
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .hamburger img{
-        display: none
     }
 
     .icons{
@@ -627,79 +639,13 @@ main h2{
         margin-top: 50px;
     }
 
-    #img1{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img2{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img3{
-        width: 500px;
-        height: 816px;
-    }
-    
-    #img4{
-        width: 500px;
-        height: 816px;
-    }
-    
-    #img5{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img6{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img7{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img8{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img9{
-        width: 500px;
-        height: 816px;
-    }
-    
-    #img10{
-        width: 500px;
-        height: 816px;
-    }
-    
-    #img11{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img12{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img13{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img14{
-        width: 450px;
-        height: 350px;
-    }
-    
-    #img15{
-        width: 500px;
-        height: 816px;
+    .images,
+    #img1, #img2, #img3, #img4, #img5, #img6, #img7, #img8,
+    #img9, #img10, #img11, #img12, #img13, #img14, #img15 {
+        width: 100% !important;
+        max-width: 100%;
+        height: auto !important;
+        min-height: 220px;
     }
 
 }

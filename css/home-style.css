@@ -176,6 +176,105 @@ body{
 
 /* MEDIA QUERIES */
 
+@media (max-width: 1200px) {
+    .sidebar {
+        width: 280px;
+        margin-left: 1.25rem;
+        gap: 3rem;
+    }
+
+    .hamburger img {
+        width: 160px;
+    }
+
+    main {
+        margin-left: 340px;
+        padding: 2.5rem;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+        grid-gap: 2rem;
+        padding: 0;
+    }
+
+    #poster1 {
+        height: 420px;
+    }
+
+    .images,
+    #img1, #img2, #img3, #img4, #img5, #img6, #img7, #img8,
+    #img9, #img10, #img11, #img12, #img13, #img14, #img15 {
+        width: 100% !important;
+        max-width: 100%;
+        height: auto !important;
+        min-height: 240px;
+        aspect-ratio: 4 / 3;
+    }
+
+    #img3, #img4, #img9, #img10, #img15 {
+        aspect-ratio: 3 / 4;
+        min-height: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    main {
+        margin-left: 0 !important;
+        margin: 10px;
+        padding: 0 !important;
+    }
+
+    .mobile-nav {
+        display: block;
+    }
+
+    .toggle-button {
+        display: flex;
+    }
+
+    .mobile-nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin: 20px;
+    }
+
+    .mobile-nav img {
+        width: 120px;
+        display: block;
+    }
+
+    #mobile-links.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cards-container {
+        display: none;
+    }
+
+    #mobile-cards {
+        margin: 10px;
+        display: block;
+    }
+
+    .mobile-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 50px;
+    }
+
+    .icons {
+        display: none;
+    }
+}
+
 @media (max-width: 430px) {
 
     .sidebar{

@@ -17,8 +17,8 @@ function jsononscreen(data) {
     test.innerHTML = "";
     data.forEach(element => {
         console.log(element)
-        test.innerHTML += "<div class='artcards'> " + "<img data-index=" + count + " src='" + element.path + "' alt='' style='width: 300px;' />"
-            + "<li>" + "<span>" + "TITLE: " + "</span>" + element.title + "</li>" + "<li>" + "<span>" + "YEAR: " + "</span>" + element.date + "</li>"
+        test.innerHTML += "<div class='artcards'> " + "<img data-index=" + count + " src='" + element.path + "' alt='" + (element.title || 'Artwork') + "' />"
+            + "<li>" + "<span>" + "TITLE: " + "</span>" + element.title + "</li>" + "<li>" + "<span>" + "YEAR: " + "</span>" + (element.date ? String(element.date).slice(0, 4) : '') + "</li>"
             + "<li>" + "<span>" + "PRICE: " + "</span>" + element.price + "</li>" + "</div>";
         count++
     });
@@ -49,7 +49,7 @@ function showDetail(event) {
 
             const image = document.createElement('img');
             image.src = currentItem.path;
-            image.alt = '';
+            image.alt = currentItem.title || 'Artwork';
 
             const detailsDiv = document.createElement('div');
             detailsDiv.classList.add('details');
@@ -80,7 +80,7 @@ function showDetail(event) {
             titlePriceDiv.appendChild(buyLi);
 
             const yearLi = document.createElement('li');
-            yearLi.innerHTML = "<span> YEAR: </span>" + currentItem.date;
+            yearLi.innerHTML = "<span> YEAR: </span>" + (currentItem.date ? String(currentItem.date).slice(0, 4) : '');
 
             const priceLi = document.createElement('li');
             priceLi.innerHTML = "<span> PRICE: </span>" + currentItem.price;

@@ -1,10 +1,15 @@
 /* GENERAL STYLING */
 
+:root{
+    --titles: 'Roboto Condensed';
+}
+
 *{
     margin: 0;
     padding: 0;
     text-decoration: none;
     list-style: none;
+    font-family: var(--titles), sans-serif;
 }
 
 body{
@@ -278,119 +283,125 @@ body{
 
 }
 
-/**MAIN**/
-.details img{
-    position: relative;
-    top: 70px;
-    height: 430px;
-    left: 550px;
-   
+/**MAIN — responsive bio layout (keeps cream background + red accents)**/
+main {
+    margin-left: min(560px, 38vw);
+    padding: clamp(2rem, 5vw, 5rem) clamp(1.5rem, 4vw, 4rem) 4rem;
+    max-width: 920px;
 }
 
-.details p{
-    position: relative;
-    top: 70px;
-    left: 975px;  
-    font-size: 20px;
+.details {
+    display: grid;
+    grid-template-columns: minmax(180px, 280px) 1fr;
+    gap: 1.25rem 1.75rem;
+    align-items: end;
+    margin-bottom: 2.5rem;
 }
 
-.details p1{
-    position: relative;
-    left: 1045px; 
-    top: 75px; 
-    font-size: 20px;
+.details img {
+    width: 100%;
+    height: auto;
+    max-height: 430px;
+    object-fit: cover;
+    display: block;
 }
 
-.info h1{
-    position: relative;
-    left: 546px;
-    font-size: 35px;
-    top:120px
-    
-    
-
+.details p,
+.details p1 {
+    font-size: 1.05rem;
+    color: #5c5c5c;
+    line-height: 1.4;
 }
 
-.info p{
-    position: relative;
-    width: 50%;
+.details p1 {
+    display: block;
+    grid-column: 2;
+}
+
+.info h1 {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+}
+
+.info > p {
+    max-width: 42rem;
     text-align: justify;
-    left: 546px;
-    top:130px
+    line-height: 1.65;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
 }
 
-.info img{
-    position: relative;
-    top: 220px;
-    height: 180px;
-    width: 635px;
-    left: 544px;
+.info > img {
+    width: min(100%, 640px);
+    height: auto;
+    max-height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 2.5rem;
 }
 
-.contacts img{
+.contacts {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.contacts img {
     width: 20px;
     height: 20px;
 }
-.contacts{
-    position: relative;
-    top: 295px;
-    
-}
 
-.email{
-    position: relative;
+.email,
+.phone,
+.follow {
     display: flex;
-    left: 546px;
-}
-.email img{
-    position: relative;
-    top: 30px;
-    left: -125px;
-}
-.email p{
-    position: relative;
-    top: 30px;
-    left: -120px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
 }
 
-.phone img{
-    position: relative;
-    top: 8px;
-    left: 770px;
-}
-.phone p{
-    position: relative;
-    top: -13px;
-    left: 795px;
+.email h3,
+.follow h3 {
+    width: 100%;
+    letter-spacing: 0.08em;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
 }
 
-.follow{
-    position: relative;
-    display: flex;
-    gap: 20px;
-
-}
-.follow h3{
-    position: relative;
-    top: -64px;
-    left: 1050px;
-
+.last {
+    margin-top: 2rem;
 }
 
-.follow img{
-    position: relative;
-    left: 920px;
-    top: -35px;
+.last h2 {
+    letter-spacing: 0.06em;
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
 }
 
-.last{
-    position: relative;
-    top: 100px;
-    left: 700px;
+.last p {
+    color: #5c5c5c;
+    font-size: 0.9rem;
 }
-.last p{
-    position: relative;
-    top: 150px;
-    left: -25px;
 
+@media (max-width: 1100px) {
+    .sidebar {
+        width: 260px;
+        margin-left: 1rem;
+        gap: 2.5rem;
+    }
+
+    main {
+        margin-left: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .details p1 {
+        grid-column: 1;
+    }
 }

@@ -292,10 +292,10 @@ main {
 
 .details {
     display: grid;
-    grid-template-columns: minmax(180px, 280px) 1fr;
-    gap: 1.25rem 1.75rem;
-    align-items: end;
-    margin-bottom: 2.5rem;
+    grid-template-columns: minmax(180px, 300px) minmax(0, 1fr);
+    gap: 1.25rem 2rem;
+    align-items: start;
+    margin-bottom: 2.75rem;
 }
 
 .details img {
@@ -306,22 +306,31 @@ main {
     display: block;
 }
 
-.details p,
-.details p1 {
-    font-size: 1.05rem;
+.bio-caption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding-top: 0.35rem;
+}
+
+.bio-caption p {
+    font-size: 1.1rem;
     color: #5c5c5c;
     line-height: 1.4;
 }
 
-.details p1 {
-    display: block;
-    grid-column: 2;
+.eyebrow {
+    color: #B90909;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.78rem !important;
+    font-weight: bold;
 }
 
 .info h1 {
-    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    font-size: clamp(1.9rem, 3.2vw, 2.5rem);
     letter-spacing: 0.08em;
-    margin-bottom: 1rem;
+    margin-bottom: 1.1rem;
 }
 
 .info > p {
@@ -353,7 +362,6 @@ main {
 }
 
 .email,
-.phone,
 .follow {
     display: flex;
     flex-wrap: wrap;
@@ -361,22 +369,32 @@ main {
     gap: 0.75rem 1rem;
 }
 
+.email a {
+    color: #111;
+}
+
+.email a:hover {
+    color: #B90909;
+}
+
 .email h3,
 .follow h3 {
     width: 100%;
-    letter-spacing: 0.08em;
-    font-size: 1rem;
+    letter-spacing: 0.14em;
+    font-size: 0.8rem;
     margin-bottom: 0.25rem;
 }
 
 .last {
-    margin-top: 2rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(17, 17, 17, 0.1);
 }
 
 .last h2 {
     letter-spacing: 0.06em;
-    font-size: 1.25rem;
-    margin-bottom: 0.75rem;
+    font-size: 1.2rem;
+    margin-bottom: 0.65rem;
 }
 
 .last p {
@@ -386,22 +404,18 @@ main {
 
 @media (max-width: 1100px) {
     .sidebar {
-        width: 260px;
+        width: 240px;
         margin-left: 1rem;
-        gap: 2.5rem;
+        gap: 2rem;
     }
 
     main {
-        margin-left: 300px;
+        margin-left: 290px;
     }
 }
 
 @media (max-width: 768px) {
     .details {
         grid-template-columns: 1fr;
-    }
-
-    .details p1 {
-        grid-column: 1;
     }
 }

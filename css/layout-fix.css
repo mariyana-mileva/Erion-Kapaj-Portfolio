@@ -216,7 +216,7 @@ body:has(#homepage) {
 .sidebar {
     width: min(280px, 28vw) !important;
     margin-left: clamp(0.75rem, 2vw, 1.5rem) !important;
-    gap: clamp(2rem, 4vh, 4rem) !important;
+    gap: 2rem !important;
 }
 
 .sidebar .hamburger img {
@@ -337,3 +337,21 @@ body:has(.content-box) main {
         font-size: 0.9rem !important;
     }
 }
+
+
+/* Contact page uses its own layout */
+main.contact-main {
+    margin-left: 340px !important;
+    padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3.5rem) 4rem !important;
+    max-width: 980px;
+}
+
+@media (max-width: 1100px) {
+    main.contact-main { margin-left: 280px !important; }
+}
+
+@media (max-width: 768px) {
+    main.contact-main { margin-left: 0 !important; padding: 1.25rem 1.1rem 3rem !important; }
+}
+
+body:has(.content-box) main { /* legacy */ }

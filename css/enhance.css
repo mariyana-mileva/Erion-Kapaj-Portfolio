@@ -1,0 +1,327 @@
+/* Cross-site visual enhancement — cream / ink / #B90909 system */
+
+:root {
+    --bg: #FFFFF9;
+    --bg-soft: #f6f5ef;
+    --ink: #111111;
+    --accent: #B90909;
+    --muted: #5c5c5c;
+    --line: rgba(17, 17, 17, 0.1);
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2.5rem;
+    --space-5: 4rem;
+    --ease: 0.28s ease;
+    --ease-out: 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    --titles: 'Roboto Condensed', 'Arial Narrow', sans-serif;
+}
+
+body {
+    font-family: var(--titles);
+    background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(185, 9, 9, 0.04), transparent 55%),
+        var(--bg);
+}
+
+/* Subtle page enter */
+main,
+.gallery-grid,
+.shop-hub,
+.singlecontainer,
+#homepage {
+    animation: pageIn 0.65s var(--ease-out) both;
+}
+
+@keyframes pageIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ---- Unified sidebar rhythm ---- */
+.sidebar {
+    justify-content: space-between !important;
+    padding: 2rem 0 1.75rem;
+    gap: 2rem !important;
+}
+
+.sidebar .hamburger img {
+    transition: opacity var(--ease);
+}
+
+.sidebar .hamburger a:hover img {
+    opacity: 0.75;
+}
+
+.sidebar .navbar-links ul {
+    gap: 1.35rem !important;
+}
+
+.sidebar .navbar-links li a {
+    transition: color var(--ease);
+}
+
+.sidebar .navbar-links li a:hover {
+    color: var(--accent) !important;
+}
+
+.sidebar .portfolio img {
+    transition: transform var(--ease);
+}
+
+.sidebar .portfolio:hover img {
+    transform: translateX(6px) !important;
+}
+
+.sidebar .socials a,
+.sidebar .socials li {
+    transition: transform var(--ease), opacity var(--ease);
+}
+
+.sidebar .socials img {
+    transition: transform var(--ease), opacity var(--ease);
+}
+
+.sidebar .socials li:hover img,
+.sidebar .socials a:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+}
+
+.sidebar .bottom-text p {
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.45;
+}
+
+/* ---- Topbar polish ---- */
+.topbar .toPortfolio {
+    letter-spacing: 0.12em;
+    font-size: 0.75rem !important;
+    padding: 0.55rem 0.9rem !important;
+    transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+}
+
+.topbar .toPortfolio:hover {
+    background: var(--bg) !important;
+    color: var(--ink) !important;
+    border: 1px solid var(--ink);
+    transform: translateY(-1px);
+}
+
+.topbar .navbar-links li a {
+    transition: color var(--ease);
+}
+
+.topbar .navbar-links li a:hover {
+    color: var(--accent) !important;
+}
+
+.topbar .site-nav a {
+    position: relative;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.78rem !important;
+    color: var(--muted) !important;
+    transition: color var(--ease);
+}
+
+.topbar .site-nav a:hover {
+    color: var(--accent) !important;
+}
+
+.topbar .writtenLogo a {
+    transition: opacity var(--ease);
+}
+
+.topbar .writtenLogo a:hover {
+    opacity: 0.75;
+}
+
+/* ---- Gallery / shop cards ---- */
+.gallery-grid {
+    gap: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 3vw, 2.5rem) !important;
+    padding: clamp(1.25rem, 3vw, 2.5rem) !important;
+}
+
+.gallery-grid .artcards {
+    gap: 0.85rem;
+}
+
+.gallery-grid .artcards img {
+    transition: transform var(--ease-out), filter var(--ease) !important;
+}
+
+.gallery-grid .artcards:hover img {
+    transform: scale(1.02);
+    filter: brightness(0.78) !important;
+}
+
+.gallery-grid .artcards li {
+    transition: color var(--ease);
+}
+
+.gallery-grid .artcards:hover li span {
+    color: var(--accent);
+}
+
+.shop-hub-card {
+    gap: 0.9rem !important;
+}
+
+.shop-hub-card img {
+    transition: transform var(--ease-out), filter var(--ease) !important;
+}
+
+.shop-hub-card:hover img {
+    transform: scale(1.03);
+}
+
+.shop-hub-card span {
+    transition: color var(--ease), letter-spacing var(--ease);
+}
+
+.shop-hub-card:hover span {
+    letter-spacing: 0.12em;
+}
+
+/* ---- Home tiles ---- */
+#homepage .images,
+#homepage #poster1,
+#homepage [id^="img"] {
+    transition: transform var(--ease-out), box-shadow var(--ease);
+}
+
+#homepage .grid-cards:hover .images,
+#homepage .poster:hover #poster1 {
+    transform: translateY(-3px);
+}
+
+#homepage .image-text {
+    margin-top: 0.7rem;
+}
+
+#homepage .middle .text {
+    letter-spacing: 0.18em;
+    font-size: clamp(1rem, 2vw, 1.5rem) !important;
+    transform: translateY(6px);
+    transition: transform var(--ease-out);
+}
+
+#homepage .images:hover .middle .text {
+    transform: none;
+}
+
+/* ---- Bio refinements ---- */
+.page-bio main,
+body:has(.details) main {
+    animation: pageIn 0.65s var(--ease-out) both;
+}
+
+.details img {
+    transition: transform var(--ease-out);
+}
+
+.details:hover img {
+    transform: scale(1.01);
+}
+
+.info > img {
+    transition: filter var(--ease);
+}
+
+.info > img:hover {
+    filter: brightness(0.95);
+}
+
+.info .contacts h3 {
+    color: var(--accent);
+    letter-spacing: 0.14em !important;
+    font-size: 0.8rem !important;
+}
+
+.info .contacts a,
+.info .email p,
+.info .phone p {
+    transition: color var(--ease);
+}
+
+.follow li {
+    transition: transform var(--ease);
+}
+
+.follow li:hover {
+    transform: translateY(-2px);
+}
+
+/* ---- Buttons / detail ---- */
+.buyButton {
+    letter-spacing: 0.1em;
+    padding: 0.45rem 0.9rem !important;
+    width: auto !important;
+    transition: background var(--ease), color var(--ease), transform var(--ease);
+}
+
+.buyButton:hover {
+    transform: translateY(-1px);
+}
+
+.contactButton {
+    letter-spacing: 0.04em;
+}
+
+#backButtonContainer > button {
+    font-family: var(--titles);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: var(--ink);
+    padding: 0.35rem 0;
+    border-bottom: 1px solid transparent;
+    transition: color var(--ease), border-color var(--ease);
+}
+
+#backButtonContainer > button:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+
+.singleitem .details li {
+    margin-bottom: 0.55rem;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.singleitem .details li span {
+    color: var(--ink);
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+}
+
+/* Don't let generic main overrides crush contact */
+main.contact-main {
+    margin-left: 340px !important;
+    padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3.5rem) 4rem !important;
+    max-width: 980px;
+    background: transparent;
+}
+
+@media (max-width: 1100px) {
+    main.contact-main {
+        margin-left: 280px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    main.contact-main {
+        margin-left: 0 !important;
+        padding: 1.25rem 1.1rem 3rem !important;
+    }
+}

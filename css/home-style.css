@@ -37,15 +37,16 @@ body{
 .sidebar{
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
-    gap: 100px;
+    justify-content: space-between;
+    gap: 2rem;
     position: fixed;
-    width: 400px;
+    width: 280px;
     height: 100%;
     top: 0;
     left: 0;
     z-index: 1;
-    margin-left: 50px;
+    margin-left: 1.5rem;
+    padding: 2rem 0 1.75rem;
 }
 
 
@@ -89,7 +90,7 @@ body{
 .navbar-links ul{
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: 1.35rem;
 }
 
 .navbar-links li a{
@@ -505,8 +506,8 @@ body{
 
 
 main{
-    margin-left: 600px;
-    padding: 90px;
+    margin-left: 340px;
+    padding: clamp(2rem, 4vw, 3.5rem);
 }
 
 main h2{

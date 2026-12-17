@@ -8,197 +8,174 @@
     <link rel="stylesheet" href="css/econtact.css">
     <link rel="stylesheet" href="css/shared.css">
     <link rel="stylesheet" href="css/layout-fix.css">
+    <link rel="stylesheet" href="css/enhance.css">
     <script defer src="script.js"></script>
-
 </head>
-<body>
+<body class="page-contact">
 
     <div class="mobile-nav">
         <ul>
             <li>
-                <a href="#" class="toggle-button">
+                <a href="#" class="toggle-button" aria-label="Menu">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
                 </a>
             </li>
-
             <li>
-                <img src="images/inlinelogo.png" alt="Erion Kapaj">
+                <a href="index.html">
+                    <img src="images/inlinelogo.png" alt="Erion Kapaj">
+                </a>
             </li>
         </ul>
     </div>
 
     <div class="navbar-links" id="mobile-links">
-
-                <ul>
+        <ul>
             <li>
-            <a href="paintings-home.html">
-                <div class="portfolio">
-                    <span class="hover-underline-animation">Works</span>
-                    <img src="images/rightarrow.png" alt="">
-                </div>
-            </a>
-            </li>
-            <li>
-            <a href="bio.html">
-                <span class="hover-underline-animation">Bio</span>
-            </a>
-            </li>
-            <li>
-            <a href="contact.html">
-                <span class="hover-underline-animation">Contact Me</span>
-            </a>
-            </li>
-            <li>
-                <a href="shop.html">
-                    <span class="hover-underline-animation">Shop</span>
-                </a>
-            </li>
-        </ul>
-
-    </div>
-
-    <div class="sidebar">
-
-        <div class="hamburger">
-
-            <div> 
-                <a href="index.html">
-                    <img src="images/stackedlogo.png" alt="Erion Kapaj">
-                </a>
-            </div>
-            
-        </div>
-
-        <div class="navbar-links">
-
-            <ul>
-                <li>
                 <a href="paintings-home.html">
                     <div class="portfolio">
                         <span class="hover-underline-animation">Works</span>
                         <img src="images/rightarrow.png" alt="">
                     </div>
                 </a>
-                </li>
-                <li>
+            </li>
+            <li>
                 <a href="bio.html">
                     <span class="hover-underline-animation">Bio</span>
                 </a>
-                </li>
-                <li>
+            </li>
+            <li>
                 <a href="contact.html">
                     <span class="hover-underline-animation">Contact Me</span>
                 </a>
-                </li>
-                <li>
+            </li>
+            <li>
                 <a href="shop.html">
                     <span class="hover-underline-animation">Shop</span>
                 </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="sidebar">
+        <div class="hamburger">
+            <div>
+                <a href="index.html">
+                    <img src="images/stackedlogo.png" alt="Erion Kapaj">
+                </a>
+            </div>
+        </div>
+
+        <div class="navbar-links">
+            <ul>
+                <li>
+                    <a href="paintings-home.html">
+                        <div class="portfolio">
+                            <span class="hover-underline-animation">Works</span>
+                            <img src="images/rightarrow.png" alt="">
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="bio.html">
+                        <span class="hover-underline-animation">Bio</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="contact.html" aria-current="page">
+                        <span class="hover-underline-animation">Contact Me</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="shop.html">
+                        <span class="hover-underline-animation">Shop</span>
+                    </a>
                 </li>
             </ul>
-
-
         </div>
 
         <ul class="icons">
-            
             <div class="socials">
-                <li><img src="images/in.png" alt="LinkedIn"></li>
-                <li><img src="images/fb.png" alt="Facebook"></li>
-                <li><img src="images/tw.png" alt="Twitter"></li>
+                <li><a href="#" aria-label="LinkedIn"><img src="images/in.png" alt="LinkedIn"></a></li>
+                <li><a href="#" aria-label="Facebook"><img src="images/fb.png" alt="Facebook"></a></li>
+                <li><a href="#" aria-label="Twitter"><img src="images/tw.png" alt="Twitter"></a></li>
             </div>
-
             <div class="bottom-text">
-                <li><p>&copy Copyright 2023 Erion Kapaj</p></li>
+                <li><p>&copy; Copyright 2023 Erion Kapaj</p></li>
                 <li><p>All rights reserved</p></li>
             </div>
         </ul>
-
     </div>
 
-    <main>
-        <div class="content-box">
-            <div class="left-side-image">
-                <img src="images/thinking-man.png" alt="Erion Kapaj artwork">
-            </div>
-            <div class="right-side-contact-form">
-                <div class="title">
-                    <p>Contact me</p>
-                </div>
-                <div class="contact-form-box">
-                    <div class="contact-form">
-                        <form action="https://formsubmit.co/izunie.trash@gmail.com" method="POST">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="hidden" name="_template" value="table">
+    <main class="contact-main">
+        <header class="contact-intro">
+            <p class="eyebrow">Get in touch</p>
+            <h1>Contact</h1>
+            <p class="lead">For commissions, purchases, or studio inquiries — send a note and Erion will get back to you.</p>
+        </header>
 
+        <div class="contact-layout">
+            <figure class="contact-portrait">
+                <img src="images/thinking-man.png" alt="Artwork by Erion Kapaj">
+            </figure>
 
-                            <label for="fullName">Full name</label>
-                            <input type="text" id="fullName" name="fullName" placeholder="" required>
+            <form class="contact-form" action="https://formsubmit.co/erionkapaj@gmail.com" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_subject" value="Portfolio contact — Erion Kapaj">
 
-                            <label for="email">Email</label>
-                            <input type="email" name="email" placeholder="">
-
-
-                            <label for="message">Message</label>
-                            <textarea type="text" id="message" name="message" placeholder="Enter your message here"
-                                required></textarea>
-
-                            <input type="submit" value="SEND">
-
-                        </form>
-                    </div>
-
-                    <div class="contacts-info">
-                        <div class="email">
-                            <h2>Contact</h2>
-                            <p>erionkapaj@gmail.com</p>
-                        </div>
-
-                        <div class="based-in">
-                            <h2>Based in</h2>
-                            <p>Athens, Greece</p>
-                        </div>
-
-                        <div class="social-media">
-                            <div class="instagram">
-                                <a href="#"><img
-                                        src="images/in.png" alt="LinkedIn"></a>
-                            </div>
-                            <div class="facebook">
-                                <a href="#"><img
-                                        src="images/fb.png" alt="Facebook"></a>
-                            </div>
-                            <div class="git">
-                                <a href="#"><img src="images/in.png"
-                                        alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-
+                <div class="field">
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName" required autocomplete="name">
                 </div>
 
-            </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email">
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or the work you’re interested in" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Send message</button>
+            </form>
+
+            <aside class="contact-aside">
+                <div class="aside-block">
+                    <h2>Email</h2>
+                    <a href="mailto:erionkapaj@gmail.com">erionkapaj@gmail.com</a>
+                </div>
+                <div class="aside-block">
+                    <h2>Based in</h2>
+                    <p>Athens, Greece</p>
+                </div>
+                <div class="aside-block">
+                    <h2>Follow</h2>
+                    <div class="aside-socials">
+                        <a href="#" aria-label="LinkedIn"><img src="images/in.png" alt=""></a>
+                        <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></a>
+                        <a href="#" aria-label="Twitter"><img src="images/tw.png" alt=""></a>
+                    </div>
+                </div>
+            </aside>
         </div>
-</main>
+    </main>
 
     <footer>
-        
         <ul class="mobile-footer">
-            
             <div class="mobile-socials">
                 <li><img src="images/in.png" alt="LinkedIn"></li>
                 <li><img src="images/fb.png" alt="Facebook"></li>
                 <li><img src="images/tw.png" alt="Twitter"></li>
             </div>
-
             <div class="mobile-bottom-text">
-                <li><p>&copy Copyright 2023 Erion Kapaj. All rights reserved</p></li>
+                <li><p>&copy; Copyright 2023 Erion Kapaj. All rights reserved</p></li>
             </div>
         </ul>
     </footer>
-
 
 </body>
 </html>
